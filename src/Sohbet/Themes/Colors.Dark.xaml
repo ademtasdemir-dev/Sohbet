@@ -1,0 +1,57 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Sohbet Dark (Windows 11 Fluent) – Sky-Blue #1E90FF + warmes Orange -->
+    <Color x:Key="WindowBackgroundColor">#1C1F26</Color>
+
+    <SolidColorBrush x:Key="Bg.Window" Color="#1C1F26"/>
+    <SolidColorBrush x:Key="Bg.Footer" Color="#191C22"/>
+    <SolidColorBrush x:Key="Bg.Card" Color="#252932"/>
+    <SolidColorBrush x:Key="Bg.CardHover" Color="#2B303A"/>
+    <SolidColorBrush x:Key="Bg.Inset" Color="#20242C"/>
+    <SolidColorBrush x:Key="Bg.Input" Color="#2C313B"/>
+    <SolidColorBrush x:Key="Bg.InputHover" Color="#343A46"/>
+    <SolidColorBrush x:Key="Bg.Popup" Color="#2C313B"/>
+    <SolidColorBrush x:Key="Bg.ItemHover" Color="#3D4452"/>
+    <SolidColorBrush x:Key="Bg.ItemSelected" Color="#1E3A5F"/>
+    <SolidColorBrush x:Key="Bg.Pill" Color="#353B47"/>
+    <SolidColorBrush x:Key="Bg.Subtle" Color="#323844"/>
+    <SolidColorBrush x:Key="Bg.SubtleHover" Color="#3C4351"/>
+
+    <SolidColorBrush x:Key="Border.Subtle" Color="#343A46"/>
+    <SolidColorBrush x:Key="Border.Strong" Color="#4A5160"/>
+    <SolidColorBrush x:Key="Border.Input" Color="#424957"/>
+
+    <SolidColorBrush x:Key="Text.Primary" Color="#F3F5F8"/>
+    <SolidColorBrush x:Key="Text.Secondary" Color="#C3C9D3"/>
+    <SolidColorBrush x:Key="Text.Muted" Color="#959DAA"/>
+    <SolidColorBrush x:Key="Text.OnAccent" Color="#FFFFFF"/>
+
+    <SolidColorBrush x:Key="Accent" Color="#1E90FF"/>
+    <SolidColorBrush x:Key="Accent.Hover" Color="#3A9FFF"/>
+    <SolidColorBrush x:Key="Accent.Pressed" Color="#1677D9"/>
+    <SolidColorBrush x:Key="Accent.Text" Color="#5CB0FF"/>
+    <SolidColorBrush x:Key="Accent.Soft" Color="#1A3352"/>
+    <SolidColorBrush x:Key="Accent.SoftBorder" Color="#2D5A8C"/>
+
+    <SolidColorBrush x:Key="Orange" Color="#FF5A1F"/>
+    <SolidColorBrush x:Key="Orange.Hover" Color="#FF7240"/>
+    <SolidColorBrush x:Key="Orange.Pressed" Color="#E04A12"/>
+    <SolidColorBrush x:Key="Orange.Soft" Color="#3F2418"/>
+    <SolidColorBrush x:Key="Orange.Text" Color="#FF8A5C"/>
+
+    <SolidColorBrush x:Key="Success" Color="#22C55E"/>
+    <SolidColorBrush x:Key="Success.Soft" Color="#16301F"/>
+    <SolidColorBrush x:Key="Success.SoftBorder" Color="#24603A"/>
+    <SolidColorBrush x:Key="Success.Text" Color="#5EE08F"/>
+
+    <SolidColorBrush x:Key="Danger" Color="#EF4444"/>
+    <SolidColorBrush x:Key="Danger.Soft" Color="#3B1E22"/>
+    <SolidColorBrush x:Key="Danger.Text" Color="#FF8F8F"/>
+
+    <SolidColorBrush x:Key="Warning.Soft" Color="#3A2C14"/>
+    <SolidColorBrush x:Key="Warning.SoftBorder" Color="#7A5A1C"/>
+    <SolidColorBrush x:Key="Warning.Text" Color="#FFC266"/>
+
+    <SolidColorBrush x:Key="Scroll.Thumb" Color="#5A6272"/>
+    <SolidColorBrush x:Key="Scroll.ThumbHover" Color="#7A8394"/>
+</ResourceDictionary>

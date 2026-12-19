@@ -1,0 +1,51 @@
+# Build outputs
+bin/
+obj/
+publish/
+dist/
+installer/Output/
+
+# Whisper & ML models (niemals ins Repo committen!)
+*.bin
+*.gguf
+*.onnx
+*.pt
+*.pth
+/models/
+/Models/
+
+# Installers & compiled binaries
+*.exe
+*.msi
+*.msix
+
+# IDE & Editor files
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+.idea/
+
+# Logs, Temp & Local Config
+*.log
+*.tmp
+*.wav
+*.mp3
+appsettings.local.json
+settings.json
+.env
+.env.*
+
+# Archive & Backups (z. B. .git.zip)
+*.zip
+*.7z
+*.rar
+
+# Lokale Design-Vorlagen (ca. 57 MB) – bleiben nur lokal, nicht auf GitHub
+branding/UI-Referenzen/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store

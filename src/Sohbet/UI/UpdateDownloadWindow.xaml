@@ -1,0 +1,27 @@
+<Window x:Class="Sohbet.UI.UpdateDownloadWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Sohbet – Update"
+        Icon="/Assets/app.ico"
+        Width="440"
+        SizeToContent="Height"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        Topmost="True"
+        ShowInTaskbar="True"
+        Background="{DynamicResource Bg.Window}"
+        Foreground="{DynamicResource Text.Primary}"
+        FontFamily="{StaticResource UiFont}"
+        UseLayoutRounding="True">
+    <StackPanel Margin="22,20">
+        <DockPanel Margin="0,0,0,14">
+            <Image Source="{StaticResource Img.Logo}" Width="40" Height="40" Margin="0,0,14,0" RenderOptions.BitmapScalingMode="HighQuality"/>
+            <StackPanel VerticalAlignment="Center">
+                <TextBlock x:Name="TitleText" Text="Update wird heruntergeladen…" FontSize="15" FontWeight="SemiBold"/>
+                <TextBlock x:Name="DetailText" Style="{StaticResource Caption}" Margin="0,2,0,0"/>
+            </StackPanel>
+        </DockPanel>
+        <ProgressBar x:Name="Progress" Minimum="0" Maximum="100" IsIndeterminate="False"/>
+        <Button x:Name="CancelButton" Content="Abbrechen" Style="{StaticResource SubtleButton}" HorizontalAlignment="Right" Margin="0,16,0,0" Click="CancelButton_Click"/>
+    </StackPanel>
+</Window>

@@ -1,0 +1,19 @@
+<Application x:Class="Sohbet.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             ShutdownMode="OnExplicitShutdown">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <!-- Index 0 = Farbpalette; wird vom ThemeManager zur Laufzeit (Dunkel/Hell) ausgetauscht -->
+                <ResourceDictionary Source="Themes/Colors.Dark.xaml"/>
+                <ResourceDictionary Source="Themes/Controls.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+
+            <BitmapImage x:Key="Img.Logo" UriSource="pack://application:,,,/Assets/logo-256.png"/>
+            <BitmapImage x:Key="Img.StatusRecording" UriSource="pack://application:,,,/Assets/Status/aufnahme_aktiv.png"/>
+            <BitmapImage x:Key="Img.StatusPaused" UriSource="pack://application:,,,/Assets/Status/aufnahme_pause.png"/>
+            <BitmapImage x:Key="Img.StatusProcessing" UriSource="pack://application:,,,/Assets/Status/ki_verarbeitung.png"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
